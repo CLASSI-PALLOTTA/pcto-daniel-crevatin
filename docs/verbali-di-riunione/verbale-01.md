@@ -3,7 +3,6 @@
 **Data:** 23 dicembre 2026
 **Autore:** Daniel Crevatin
 **Progetto:** PCTO, sito personale pubblicato con GitHub Pages
-**Indirizzo:** https://classi-pallotta.github.io/pcto-daniel-crevatin/
 
 ## 1. Obiettivo
 
