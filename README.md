@@ -2,7 +2,7 @@
 TEMPLATE
 # Il mio sito PCTO, Daniel Crevatin
 
-Link: https://github.com/CLASSI-PALLOTTA/pcto-daniel-crevatin
+Link: https://classi-pallotta.github.io/pcto-daniel-crevatin/
 
 È il mio sito personale: parla di me, dei miei studi in Informatica all’IIS Marconi Pieralisi e delle esperienze che ho fatto.
 
