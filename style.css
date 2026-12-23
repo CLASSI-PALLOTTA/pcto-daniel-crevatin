@@ -1,0 +1,57 @@
+:root { --bg:#eef2f8; --carta:#fff; --testo:#14213d; --blu:#2145d9; --palla:#ffc933; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { font:1.1rem/1.6 "Source Sans 3",sans-serif; background:var(--bg); color:var(--testo); }
+h1,h2,h3 { font-family:"Bricolage Grotesque",sans-serif; line-height:1.1; }
+nav { position:sticky; top:0; z-index:2; display:flex; flex-wrap:wrap; gap:1.2rem; padding:.8rem 6%; background:var(--testo); }
+nav a { color:#fff; text-decoration:none; }
+nav a:hover { color:var(--palla); }
+header { position:relative; min-height:70vh; display:flex; align-items:center; padding:0 6%; background:var(--blu); color:#fff; overflow:hidden; }
+h1 { font-size:clamp(3rem,11vw,8rem); }
+section { max-width:900px; margin:auto; padding:4rem 6% 1rem; scroll-margin-top:3rem; }
+h2 { font-size:2.2rem; margin-bottom:1.2rem; }
+h3 { margin:.3rem 0 .5rem; }
+ul { padding-left:1.2rem; }
+.scheda { background:var(--carta); padding:1.5rem; border-radius:8px; margin-bottom:1rem; }
+.progetti { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; }
+.progetti .scheda { border-top:8px solid var(--palla); }
+mark { background:#fff0bd; color:var(--testo); padding:0 .2rem; }
+button { font:inherit; font-weight:600; background:var(--blu); color:#fff; border:0; border-radius:6px; padding:.6rem 1.2rem; cursor:pointer; }
+a:focus-visible,button:focus-visible { outline:3px solid var(--palla); outline-offset:2px; }
+footer { text-align:center; padding:3rem 6%; }
+/* aggiunte per i nuovi contenuti, stesso stile */
+nav a[aria-current] { color:var(--palla); }
+header.piccola { min-height:30vh; }
+.piccola h1 { font-size:clamp(2.5rem,7vw,4.5rem); }
+p { margin-bottom:.6rem; }
+a { color:var(--blu); }
+nav a, footer a.btn { color:#fff; }
+.box, .scheda, article { background:var(--carta); padding:1.5rem; border-radius:8px; margin-bottom:1rem; }
+article { border-top:8px solid var(--palla); }
+.tre, .griglia { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1rem; margin-top:1rem; }
+.griglia .scheda { border-top:8px solid var(--palla); color:var(--testo); text-decoration:none; }
+.scorri { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; background:var(--carta); }
+th,td { padding:.5rem .8rem; border-bottom:1px solid #d5dded; text-align:left; }
+.btn { display:inline-block; background:var(--blu); color:#fff; text-decoration:none; font-weight:600; border-radius:6px; padding:.6rem 1.2rem; }
+a.btn { color:#fff; }
+.galleria { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; margin-top:1.5rem; }
+figure { font-size:.95rem; }
+figure img { width:100%; height:220px; object-fit:cover; object-position:top; cursor:zoom-in; border:1px solid #d5dded; }
+figcaption b { display:block; }
+.cv { display:block; width:100%; margin-top:1.2rem; }
+kbd { border:1px solid var(--testo); border-radius:4px; padding:0 .4rem; }
+dialog { margin:auto; padding:0; border:0; max-width:95vw; max-height:95vh; }
+dialog img { display:block; max-width:100%; cursor:zoom-out; }
+dialog::backdrop { background:#000c; }
+.livelli figure { margin:1rem 0; }
+.livelli img { height:auto; }
+.numeri { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin-top:1.5rem; }
+.numeri div { background:var(--blu); color:#fff; border-radius:8px; padding:1.2rem; border-bottom:8px solid var(--palla); }
+.numeri b { display:block; font:800 2.6rem/1.1 "Bricolage Grotesque",sans-serif; }
+.tempo { list-style:none; border-left:4px solid var(--blu); margin-left:.5rem; }
+.tempo li { position:relative; padding:0 0 1.3rem 1.5rem; }
+.tempo li::before { content:""; position:absolute; left:-11px; top:.35rem; width:18px; height:18px; border-radius:50%; background:var(--palla); border:3px solid var(--blu); }
+.tempo b { display:block; }
+ul.chip { display:flex; flex-wrap:wrap; gap:.5rem; list-style:none; padding:0; }
+.chip li { background:var(--testo); color:#fff; border-radius:99px; padding:.25rem .9rem; font-weight:600; }

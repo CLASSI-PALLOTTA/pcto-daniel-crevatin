@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Crevatin | Progetti</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<a href="index.html">Chi sono</a>
+<a href="scuola.html">Scuola</a>
+<a href="progetti.html" aria-current="page">Progetti</a>
+<a href="lavoro.html">Scuola lavoro</a>
+<a href="curriculum.html">Curriculum</a>
+</nav>
+<header class="piccola">
+<div>
+<h1>Progetti</h1>
+<p>I lavori di scuola, con i file da scaricare.</p>
+</div>
+</header>
+<main>
+<section>
+<h2>Progetti scolastici</h2>
+<article>
+    <h3>BallGame, il gioco dell’anno</h3>
+    <p>Un platform in C# con Windows Forms: si controlla una sfera attraverso tre livelli con piattaforme, spuntoni, cannoni e nemici. Si hanno tre vite, le monete ne restituiscono una persa e un timer misura quanto ci si mette.</p>
+    <p>Comandi: <kbd>A</kbd> sinistra, <kbd>D</kbd> destra, <kbd>Spazio</kbd> salto.</p>
+    <div class="livelli">
+<figure><img src="img/livello1.jpg" alt="BallGame, livello 1" loading="lazy"><figcaption>Livello 1: il prato (immagine ricostruita dal codice)</figcaption></figure>
+<figure><img src="img/livello2.jpg" alt="BallGame, livello 2" loading="lazy"><figcaption>Livello 2: la lava (immagine ricostruita dal codice)</figcaption></figure>
+<figure><img src="img/livello3.jpg" alt="BallGame, livello 3" loading="lazy"><figcaption>Livello 3: il mare (immagine ricostruita dal codice)</figcaption></figure>
+</div>
+<a class="btn" href="files/BallGame.zip" download>Scarica il progetto (ZIP)</a>
+  </article>
+  <article>
+    <h3>Gestionale pizzeria, il progetto dell’anno</h3>
+    <p>Applicazione in C# con Windows Forms, realizzata in 4AM in coppia (Borgacci e Crevatin). Gestisce clienti, dipendenti, pizze, ordini, menu, tavoli, prenotazioni e pagamenti.</p>
+    <a class="btn" href="files/Pizzeria.zip" download>Scarica il progetto (ZIP)</a>
+    <div class="galleria">
+      <figure>
+        <img src="img/er.jpg" alt="Schema ER della pizzeria disegnato a mano" loading="lazy">
+        <figcaption><b>Schema ER</b> Le entità e le relazioni, con Cliente e Dipendente derivati da Persona. <a href="files/BA_CD_4AM_Pizzeria_SchemaER.jpg" download>Scarica JPG</a></figcaption>
+      </figure>
+      <figure>
+        <img src="img/uml.jpg" alt="Diagramma UML delle classi della pizzeria" loading="lazy">
+        <figcaption><b>Diagramma UML</b> Le classi con attributi e metodi, da Ordine a Ingrediente. <a href="files/BA_CD_4AM_Pizzeria_Uml_drawio.png" download>Scarica PNG</a></figcaption>
+      </figure>
+      <figure>
+        <img src="img/analisi.png" alt="Prima pagina del documento di analisi" loading="lazy">
+        <figcaption><b>Analisi</b> Funzioni e vincoli: per esempio un tavolo non può avere due prenotazioni alla stessa ora. <a href="files/BA_CD_4AM_Pizzeria_AnalisiER.docx" download>Scarica DOCX</a></figcaption>
+      </figure>
+    </div>
+  </article>
+</section>
+</main>
+<footer><a href="https://github.com/CLASSI-PALLOTTA/pcto-daniel-crevatin">Codice su GitHub</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
